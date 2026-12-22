@@ -6,9 +6,11 @@ Es una primera ronda rápida, no una investigación. Cada pregunta termina con u
 
 ## Instalar
 
-1. Descarga `clientbril.zip`.
-2. En Claude: Ajustes, Capacidades (o Skills), sube el zip. La ejecución de código debe estar activada para que la skill dibuje la sala de espera.
-3. En un proyecto de tu consulta, escribe: "Crea mi panel de clientes".
+1. Descarga `clientbril.zip` de la [última versión](https://github.com/praktijkwerkbank/clientbril/releases/latest), en Assets.
+2. En Claude, ve a Ajustes, Capacidades (Settings, Capabilities) y activa la ejecución de código ("Code execution and file creation" o "Create and edit files"), para que la skill pueda dibujar la sala de espera.
+3. En la barra lateral, abre Plugins, haz clic en Add y luego en Upload plugin, y elige el zip. ¿Tu barra lateral todavía muestra Customize? Entonces súbelo en Customize, Skills.
+4. En un proyecto de tu consulta, escribe: "Crea mi panel de clientes".
+5. Pon el archivo de texto que recibes (`mi-panel-de-clientes.md`) en el conocimiento del proyecto. Después de cada pregunta nueva, sustitúyelo por la versión nueva.
 
 ## Qué obtienes
 

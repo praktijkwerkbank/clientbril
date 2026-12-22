@@ -57,7 +57,7 @@ Past een schaal slecht bij deze praktijk, herformuleer hem dan bovenin het panel
 4. **Geen gestapelde kwetsbaarheid.** Niet één persoon die arm, ziek, eenzaam en oud is. Leeftijd is geen zwakte.
 5. **Zorg die klopt.** Het randgeval laat zien waar je grens ligt. Rode vlaggen gaan vandaag naar de huisarts, de werkgever alleen via de bedrijfsarts.
 6. **Niets herkenbaars** uit de intake op een kaart.
-7. **Wie mist er?** Laat de acht koppen zien als lijstje en vraag: wie komt er vaak bij jou die hier niet zit? Vervang hooguit één keer.
+7. **Wie mist er?** Laat de acht koppen zien als lijstje en vraag: wie komt er vaak bij jou die hier niet zit? Vervang hooguit één keer. Heeft het panel al vragen beantwoord, dan gaat de oude kaart naar `archief` en krijgt de nieuwe cliënt een nieuw nummer. Anders staan de oude antwoorden op naam van de nieuwe.
 
 ## Humor
 

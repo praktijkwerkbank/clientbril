@@ -4,8 +4,8 @@
  "gemaakt": "2026-11-22",
  "op_aannames": false,
  "praktijk": {
-  "naam": "Fysiotherapie Kern",
-  "wat": "Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65",
+  "naam": "Fysiopraktijk De Verzonnen Rug",
+  "wat": "Verzonnen praktijk, als voorbeeld. Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65",
   "aanbod": [
    {
     "naam": "Gratis kennismaking, 15 minuten telefonisch",
@@ -22,7 +22,7 @@
   ]
  },
  "bronnen": {
-  "eigen": 8,
+  "eigen": 5,
   "markt": 0,
   "herkend": 0
  },
@@ -47,7 +47,7 @@
    "vindt_je": "Googelt 'fysio Zwolle' in de bus van de klus en belt de eerste die vandaag nog kan.",
    "nachtelijk_googelen": "rug op slot kan ik morgen gewoon steigeren",
    "zegt": [
-    "Ik kan me niet veroorloven om ziek thuis te zitten.",
+    "Een week ziek op de bank, dat kan ik me echt niet veroorloven.",
     "Zeg maar gewoon wat ik moet doen, dan doe ik het."
    ],
    "haakt_af": "Lange wachttijd voor een eerste afspraak en uitleg zonder plan.",
@@ -71,7 +71,7 @@
    "vindt_je": "Via de huisarts waar ze zelf werkt, en een buurvrouw die bij jou loopt.",
    "nachtelijk_googelen": "hoeveel fysio vergoed aanvullend pakket hoe zie ik dat in de app",
    "zegt": [
-    "Hoeveel behandelingen heb ik nog over bij mijn verzekering?",
+    "Hoeveel behandelingen heb ik dit jaar nog over, kun jij dat zien?",
     "Ik dacht dat het vanzelf over zou gaan."
    ],
    "haakt_af": "Een prijs zonder uitleg over wat de verzekering vergoedt, en alles wat ze zelf moet bijleggen.",
@@ -95,8 +95,8 @@
    "vindt_je": "Googelt, vergelijkt reviews en kijkt op Instagram of de praktijk ook sporters helpt.",
    "nachtelijk_googelen": "halve marathon trainen met rugpijn of eerst fysio schema",
    "zegt": [
-    "Als ik weet hoeveel keer het wordt, kan ik het plannen.",
-    "Ik heb in april een halve marathon, red ik dat of niet?"
+    "Ik wil weten waarom het na elke duurloop terugkomt, anders train ik maar wat.",
+    "Als ik weet hoeveel keer het wordt, kan ik het plannen."
    ],
    "haakt_af": "Vaagheid over hoeveel afspraken het worden.",
    "dimensies": {
@@ -119,8 +119,8 @@
    "vindt_je": "Via haar huisarts, en een collega die positief was.",
    "nachtelijk_googelen": "nekartrose of slijtage verschil uitleg voor leken",
    "zegt": [
-    "Ik wil eerst snappen waarom het steeds terugkomt, anders begin ik niet.",
-    "Als ik weet hoeveel keer het wordt, kan ik het plannen."
+    "Ik wil eerst snappen waar het steeds vandaan komt, anders begin ik niet.",
+    "Met een einddatum erbij wil ik er best over nadenken."
    ],
    "haakt_af": "Beloftes als 'binnen zes weken pijnvrij'.",
    "dimensies": {
@@ -144,8 +144,8 @@
    "vindt_je": "Via een collega, en daarna vergelijkt ze prijzen online en belt haar verzekeraar.",
    "nachtelijk_googelen": "hoeveel fysio heb ik nog over dit jaar en kan ik dat ergens zien",
    "zegt": [
-    "Dan wacht ik eerst af of mijn verzekering het vergoedt.",
-    "Hoeveel behandelingen heb ik nog over bij mijn verzekering?"
+    "Ik bel eerst even hoeveel keer ik nog vergoed krijg.",
+    "Als het niet vergoed wordt, wacht ik liever nog even."
    ],
    "haakt_af": "Alles waarvan ze niet zeker weet of het vergoed wordt. Dan belt ze eerst de verzekeraar en komt ze vaak niet terug.",
    "dimensies": {
@@ -169,7 +169,7 @@
    "vindt_je": "Via een collega-chauffeur, en hij belt liever dan dat hij iets online regelt.",
    "nachtelijk_googelen": "oefeningen rug in vrachtwagen cabine parkeerplaats",
    "zegt": [
-    "Mijn vorige fysio liet me alleen maar op een apparaat liggen.",
+    "Bij mijn vorige fysio lag ik alleen maar op een apparaat.",
     "Ik ben er vier dagen niet, hoe moet dat dan?"
    ],
    "haakt_af": "Vooruitbetalen, woorden als 'traject', en een apparaat in plaats van iemand die kijkt.",
@@ -193,8 +193,8 @@
    "vindt_je": "Kent de praktijk al, belt alleen als het pijn doet.",
    "nachtelijk_googelen": "rugpijn komt steeds terug na fysio waarom",
    "zegt": [
-    "Ik doe de oefeningen echt, maar niet elke dag.",
-    "Het ging toch goed?"
+    "Na twee keer ging het toch weer goed?",
+    "Ik doe de oefeningen echt, maar niet elke dag."
    ],
    "haakt_af": "Het gevoel dat hij wordt vastgehouden voor omzet.",
    "dimensies": {
@@ -217,7 +217,7 @@
    "vindt_je": "Googelt in paniek en belt de eerste praktijk die opneemt.",
    "nachtelijk_googelen": "uitstralende pijn been fysio of huisarts eerst",
    "zegt": [
-    "Ik moet morgen weer op de steiger, dat lukt zo echt niet.",
+    "Nog een dag ziek thuis kan niet, ik moet morgen weer de steiger op.",
     "Kan het niet gewoon even recht gezet worden?"
    ],
    "haakt_af": "Een afspraak over twee weken of het gevoel dat niemand hem serieus neemt.",
@@ -339,7 +339,7 @@
     }
    ],
    "kort": [
-    "De naam trekt bijna niemand over de streep en jaagt ook bijna niemand weg.",
+    "Twee van de vier zeggen ja, één twijfelt en één haakt af.",
     "Het splijt op wat 'sterk' oproept: trainen voor Lotte, een sportschool voor Ingrid, en voor Marco een etiket dat een opdrachtgever kan lezen.",
     "Wat je leert: het werk zit in de regel onder de naam, met wat iemand weer kan en hoe lang het duurt."
    ],
@@ -347,7 +347,7 @@
     {
      "nr": 1,
      "oordeel": "ja",
-     "waarom": "Klinkt als iets doen, al zet hij het niet waar een opdrachtgever het leest."
+     "waarom": "Klinkt als iets doen, al zet ik het niet waar een opdrachtgever het leest."
     },
     {
      "nr": 2,
@@ -356,12 +356,12 @@
     {
      "nr": 3,
      "oordeel": "ja",
-     "waarom": "Sterk klinkt als trainen, en dat zoekt ze."
+     "waarom": "Sterk klinkt als trainen, en dat zoek ik."
     },
     {
      "nr": 4,
      "oordeel": "twijfel",
-     "waarom": "Ze denkt aan een sportschool en klikt pas als eronder staat wat ze weer kan."
+     "waarom": "Ik denk aan een sportschool en klik pas als eronder staat wat ik weer kan."
     },
     {
      "nr": 5,
@@ -370,7 +370,7 @@
     {
      "nr": 6,
      "oordeel": "nee",
-     "waarom": "Een mooie naam bewijst niets; dat had zijn vorige fysio ook."
+     "waarom": "Een mooie naam bewijst niets; die had mijn vorige fysio ook."
     },
     {
      "nr": 7,
@@ -389,7 +389,7 @@
    "toetsblok": {
     "weddenschap": "Minstens 3 van 5 cliënten in de wachtkamer raden bij alleen het woord 'Rugsterk' dat het om oefenen en uitleg gaat.",
     "vraag": "Vertel eens hoe je de vorige keer een fysio koos: wat las je, en waarop klikte je?",
-    "minitest": "Leg in de wachtkamer twee kaartjes neer, met en zonder de regel 'weer tillen, fietsen of hardlopen zonder pijn', en vraag tien mensen welke ze zouden meenemen.",
+    "minitest": "Laat vijf mensen in de wachtkamer een kaartje zien met alleen het woord 'Rugsterk', vraag wat ze denken dat het is en schrijf hun antwoord letterlijk op.",
     "stopregel": "Raden op 13 december minder dan 3 van de 5 waar het om gaat, dan test je een tweede naam naast Rugsterk."
    }
   }

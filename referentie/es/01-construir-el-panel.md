@@ -42,7 +42,7 @@ No inventes un panel de la nada. Sigue este orden:
 **Dos sillas del no.** Pon `"nee_stoel": true` en dos clientes. Defienden la razón más fuerte para no comprar en esta consulta: el escéptico, quien quiere algo distinto de lo que ofreces, quien ya compró algo una vez y nunca lo usó. No son una caricatura: tienen una razón de verdad.
 
 **Cuatro dimensiones,** repartidas lo más distintas posible:
-- `geld`: 0 = cada euro cuenta, 100 = si ayuda, el precio da igual
+- `geld`: 0 = va muy justo de dinero, 100 = si ayuda, el precio da igual
 - `fase`: 0 = acaba de pasar, tiene que parar ya, 100 = viene de hace años
 - `hulp`: 0 = nunca ha pedido ayuda, 100 = ya lo ha probado casi todo
 - `scepsis`: 0 = se cree rápido lo que le prometen, 100 = quiere pruebas
@@ -57,7 +57,7 @@ Si una escala encaja mal con esta consulta, reformúlala arriba en el panel (`di
 4. **Sin vulnerabilidad apilada.** No una sola persona pobre, enferma, sola y mayor. La edad no es una debilidad.
 5. **Cuidado que encaje.** El caso límite muestra dónde está tu límite. Las señales de alarma van hoy mismo al médico, y la empresa solo entra a través del servicio de prevención o el médico del trabajo.
 6. **Nada reconocible** de la entrevista en una ficha.
-7. **¿Quién falta?** Enseña los ocho `kop` en una lista y pregunta: ¿quién viene a menudo y no está aquí? Cambia una ficha como mucho, una sola vez.
+7. **¿Quién falta?** Enseña los ocho `kop` en una lista y pregunta: ¿quién viene a menudo y no está aquí? Cambia una ficha como mucho, una sola vez. Si el panel ya ha respondido preguntas, la ficha antigua pasa a `archief` y el cliente nuevo recibe un número nuevo. Si no, las respuestas antiguas quedan a nombre del nuevo.
 
 ## Humor
 

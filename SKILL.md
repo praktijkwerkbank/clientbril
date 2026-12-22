@@ -4,7 +4,7 @@ description: "Builds a small panel of 8 made-up but realistic clients of your pr
 license: CC BY 4.0 for the texts, MIT for the script and template (see LICENSE)
 metadata:
   author: Jens Kemna, Praktijkwerkbank (praktijkwerkbank.nl)
-  version: "2.0.1 (december 2026)"
+  version: "2.0.2 (december 2026)"
 ---
 
 # The Client Lens (Cliëntbril / Lente del cliente)
@@ -45,17 +45,23 @@ In the chat, say only the three sentences and the bet, then point to the page. T
 2. **Intake, four questions, one at a time** (`01`): what you do and for whom; your offer and prices; five literal client phrases; who drops out or never comes. Read the website yourself first and only ask what is missing. No clients or phrases yet? Follow the route in `01` (recognise typical phrases, read public reviews) and mark what is an assumption.
 3. **Write eight cards** (`01`). The card describes the person, never the offer: situation, why now, what they tried, their own words, money, what makes them drop out, where they look for help, and one line they google at 2 a.m. Mix: about four core clients, two doubters, one edge case, and optionally one referrer or partner. Two of the eight get `"nee_stoel": true`: they defend the strongest reason not to buy. Spread them on four dimensions (money, stage, earlier help, scepticism).
 4. **Recognition round.** Show the eight headlines as a list and ask who is missing. Adjust once.
-5. **Build and show** (below). Then ask what they want to put before the panel first.
+5. **Build and show** (below), and say how to keep the panel. Then ask what they want to put before the panel first.
 
 ## Workflow: an existing panel
 
-The text file `mijn-clientenpanel.md` (or `my-client-panel.md`, `mi-panel-de-clientes.md`) ends with a json block: that block **is** `panel.json`. Load it, add the new question to `vragen` with today's `datum`, rebuild, and show only the new question's page. If the user corrects a card or adds real phrases, update the card, not the whole panel. A panel from version 1 (twenty clients) still builds; offer once to slim it down to eight, keeping old questions readable through `archief`.
+The text file `mijn-clientenpanel.md` (or `my-client-panel.md`, `mi-panel-de-clientes.md`) ends with a json block: that block **is** `panel.json`. It normally sits in the project knowledge. Is it not there, ask the user for the file instead of starting over; are there several, use the one with the newest question and say which one you took. Load it, add the new question to `vragen` with today's `datum`, rebuild, and show only the new question's page. If the user corrects a card or adds real phrases, update the card, not the whole panel.
+
+**A number belongs to one person, for good.** Old answers are shown under whoever has that `nr` now. Correcting or sharpening a card keeps its `nr`. Putting a different person on the chair, once there are questions, means: move the old card to `archief` with its own `nr`, and give the new card a `nr` higher than any in `profielen` and `archief`. Never renumber old answers. The script cannot see that you gave an existing number to someone else, so check this yourself.
+
+A panel from version 1 (twenty clients) still builds; offer once to slim it down to eight, keeping old questions readable through `archief`. Clients who stay keep their `nr` and are not in `archief`; new cards start at 21, not at 1.
 
 ## Building the visual
 
 Write `panel.json` (schema below).
-- **With code:** `python3 scripts/maak_panel.py panel.json <folder>`. It checks the data, prints warnings (too kind, too alike, a card that mentions the offer, a test block without a date) and writes `clientenpanel.html` (the waiting room with an index of questions), `vragen/NN-....html` (one page per question) and the text file. Fix real warnings before showing anything.
-- **Without code:** make one HTML artifact from `assets/clientenpanel-sjabloon.html`. Copy it exactly and replace only `/*PANEL_DATA*/null` with the JSON (escape every `<` as `<`). To open on a question, also replace `/*START*/null` with its number. Give the text version as a separate block, ending with the json.
+- **With code:** `python3 scripts/maak_panel.py panel.json <folder>`. It checks the data, prints warnings (too kind, too alike, a card that mentions the offer, a client without an answer, a number that is in both `profielen` and `archief`, assumptions that are not marked, a test block without a date) and stops with an explanation when a field has the wrong type. It writes `clientenpanel.html` (the waiting room with an index of questions), `vragen/NN-....html` (one page per question) and the text file. Fix real warnings before showing anything. A `NOTE` names a page of an older version of a question: tell the user, and only remove it if they agree.
+- **Without code:** make one HTML artifact from `assets/clientenpanel-sjabloon.html`. Copy it exactly and replace only `/*PANEL_DATA*/null` with the JSON (first replace every `<` inside that JSON with the six characters `\u003c`, backslash included; otherwise a `</script>` in a text breaks the page). To open on a question, also replace `/*START*/null` with its number. Give the text version as a separate block, ending with the json.
+
+**Keep the panel.** You cannot save the text file in the project yourself, so end every build, the first one and each one after a new question or a corrected card, with this sentence in the user's language: "Put `mijn-clientenpanel.md` in the project knowledge of your project and remove the previous version, so your next conversation starts with this panel." Use the file name of their language. No project? Then they keep the file and add it to the next conversation.
 
 ## Humour, in one rule
 
@@ -73,7 +79,7 @@ Humour only in the headline (`kop`) and the 2 a.m. search line: laugh at the sit
 ```json
 {
   "versie": 2, "taal": "nl", "gemaakt": "2026-11-22", "op_aannames": false,
-  "praktijk": {"naam": "Praktijk De Ruggengraat", "wat": "Fysio voor rug en nek in Zwolle", "aanbod": [{"naam": "Losse behandeling", "prijs": "€45"}]},
+  "praktijk": {"naam": "Fysiopraktijk De Verzonnen Rug", "wat": "Verzonnen praktijk: fysio voor rug en nek in Zwolle", "aanbod": [{"naam": "Losse behandeling", "prijs": "€45"}]},
   "bronnen": {"eigen": 6, "markt": 3, "herkend": 0},
   "intake": {"Wat en voor wie": "...", "Cliëntzinnen": "..."},
   "profielen": [{
@@ -97,9 +103,12 @@ Humour only in the headline (`kop`) and the 2 a.m. search line: laugh at the sit
 }
 ```
 
+- `antwoorden`: one per client, never two for the same `nr`; `nvt` for a client who is not at the table.
 - `groep`: `kern`, `twijfel`, `rand`, `verwijzer`. `oordeel`: `ja`, `twijfel`, `nee`, `nvt` (not at the table). `prijsgevoel` only for a price.
-- `dimensies` 0 to 100: `geld` (every euro counts … price does not matter), `fase` (just happened … for years), `hulp` (never sought help … tried a lot), `scepsis` (believes promises … wants proof).
-- `archief`: dropped profiles that old questions still refer to. `prikbord: false` removes the small Praktijkwerkbank poster. Keys stay Dutch; values follow the user.
+- `dimensies` 0 to 100: `geld` (every penny counts … price does not matter), `fase` (just happened … for years), `hulp` (never sought help … tried a lot), `scepsis` (believes promises … wants proof). Does a scale fit this practice badly, rename its two ends at the top level of the file, next to `praktijk` (optional, always both ends): `"dimensies": {"geld": {"links": "what 0 means", "rechts": "what 100 means"}}`.
+- `zegt`, `kort` and `bezwaren` are always lists, also with one sentence. `true` and `false` without quotes.
+- `nr`: one person, for good; never reuse the number of someone who already answered.
+- `archief`: dropped profiles that old questions still refer to, each with their own `nr`, which no card in `profielen` has. `prikbord: false` removes the small Praktijkwerkbank poster. Keys stay Dutch; values follow the user.
 
 ## Files
 

@@ -42,7 +42,7 @@ Don't invent a panel out of thin air. Work in this order:
 **Two no-chairs.** Give two clients `"nee_stoel": true`. They defend the strongest reason not to buy that fits this practice: the sceptic, the person who wants something other than what you offer, the one who bought something once and never used it. They are not caricatures: their reason is real.
 
 **Four dimensions,** spread as widely as you can:
-- `geld`: 0 = every pound counts, 100 = if it helps, price doesn't matter
+- `geld`: 0 = every penny counts, 100 = if it helps, price doesn't matter
 - `fase`: 0 = just happened, it has to stop now, 100 = been going on for years
 - `hulp`: 0 = never sought help, 100 = tried a lot already
 - `scepsis`: 0 = believes promises quickly, 100 = wants proof
@@ -57,7 +57,7 @@ If a scale fits this practice badly, rephrase it at the top of the panel (`dimen
 4. **No stacked vulnerability.** Not one person who is poor, ill, lonely and old. Age is not a weakness.
 5. **Care that holds up.** The edge case shows where your boundary is. Red flags go to the GP today; the employer only via occupational health.
 6. **Nothing identifying** from the intake ends up on a card.
-7. **Who is missing?** Show the eight headlines as a list and ask: who often comes to you that isn't here? Swap once at most.
+7. **Who is missing?** Show the eight headlines as a list and ask: who often comes to you that isn't here? Swap once at most. Has the panel already answered questions, then the old card moves to `archief` and the new client gets a new number. Otherwise the old answers end up under the new client's name.
 
 ## Humour
 

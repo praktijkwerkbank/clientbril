@@ -1,6 +1,6 @@
-# Mijn cliëntenpanel: Fysiotherapie Kern
+# Mijn cliëntenpanel: Fysiopraktijk De Verzonnen Rug
 
-Praktijk: Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65
+Praktijk: Verzonnen praktijk, als voorbeeld. Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65
 
 - Gratis kennismaking, 15 minuten telefonisch: €0
 - Losse behandeling (vaak deels via aanvullende verzekering): €45
@@ -10,7 +10,7 @@ Gemaakt: 2026-11-22
 
 > Verzonnen profielen. Dit zijn hypotheses, geen onderzoek: toets ze bij echte cliënten.
 
-Gebouwd op 8 eigen cliëntzinnen.
+Gebouwd op 5 eigen cliëntzinnen.
 
 ## Wat de praktijkhouder vertelde (intake)
 
@@ -27,7 +27,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Zzp-timmerman, werkt vooral aan renovaties in en rond Zwolle. Getrouwd, twee kinderen, de hypotheek loopt gewoon door als hij stilstaat.
 - **Waarom nu:** Hij stond vorige week met een kozijn in zijn handen en kon niet meer rechtop komen; de klus van volgende maand staat al gepland.
 - **Al geprobeerd:** Ibuprofen, een warmtepleister en een dag op de bank. Dat hielp tot hij weer ging tillen.
-- **Zegt letterlijk:** "Ik kan me niet veroorloven om ziek thuis te zitten." "Zeg maar gewoon wat ik moet doen, dan doe ik het."
+- **Zegt letterlijk:** "Een week ziek op de bank, dat kan ik me echt niet veroorloven." "Zeg maar gewoon wat ik moet doen, dan doe ik het."
 - **Geld:** Heeft een basisverzekering met een kleine aanvullende. Betaalt liever zelf dan dat hij een week niet werkt, want een dag stilstaan kost hem meer dan een behandeling.
 - **Haakt af op:** Lange wachttijd voor een eerste afspraak en uitleg zonder plan.
 - **Zoekt hulp via:** Googelt 'fysio Zwolle' in de bus van de klus en belt de eerste die vandaag nog kan.
@@ -40,7 +40,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Doktersassistente, werkt vier dagen, moeder van drie kinderen van 6 tot 14. Haar man werkt in ploegendienst.
 - **Waarom nu:** Ze kan haar jongste niet meer optillen zonder een steek in haar onderrug.
 - **Al geprobeerd:** Oefeningen van internet en een keer een sportmassage bij een vriendin van een vriendin.
-- **Zegt letterlijk:** "Hoeveel behandelingen heb ik nog over bij mijn verzekering?" "Ik dacht dat het vanzelf over zou gaan."
+- **Zegt letterlijk:** "Hoeveel behandelingen heb ik dit jaar nog over, kun jij dat zien?" "Ik dacht dat het vanzelf over zou gaan."
 - **Geld:** Elke maand is krap. Wat de aanvullende verzekering vergoedt is prima, alles wat ze zelf moet bijleggen gaat ten koste van iets voor de kinderen.
 - **Haakt af op:** Een prijs zonder uitleg over wat de verzekering vergoedt, en alles wat ze zelf moet bijleggen.
 - **Zoekt hulp via:** Via de huisarts waar ze zelf werkt, en een buurvrouw die bij jou loopt.
@@ -53,7 +53,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Accountmanager bij een softwarebedrijf, zit veel in de auto. Loopt drie keer per week hard en wil volgend jaar een halve marathon.
 - **Waarom nu:** Na elke lange autorit trekt het in haar onderrug, en na de laatste duurloop bleef het twee dagen.
 - **Al geprobeerd:** Een foamroller, yoga-video's en een sportfysio in haar vorige woonplaats die wel goed was.
-- **Zegt letterlijk:** "Als ik weet hoeveel keer het wordt, kan ik het plannen." "Ik heb in april een halve marathon, red ik dat of niet?"
+- **Zegt letterlijk:** "Ik wil weten waarom het na elke duurloop terugkomt, anders train ik maar wat." "Als ik weet hoeveel keer het wordt, kan ik het plannen."
 - **Geld:** Betaalt zonder veel na te denken voor iets dat werkt en waar een plan achter zit. Haar grens ligt bij dingen die ze niet kan overzien.
 - **Haakt af op:** Vaagheid over hoeveel afspraken het worden.
 - **Zoekt hulp via:** Googelt, vergelijkt reviews en kijkt op Instagram of de praktijk ook sporters helpt.
@@ -66,7 +66,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Docent Nederlands op een mbo, werkt vier dagen. Getrouwd, leest graag, wandelt met haar man.
 - **Waarom nu:** Haar nek verstijft tijdens het nakijken, en ze wil weten of het erger wordt of zo blijft.
 - **Al geprobeerd:** Twee fysio's, een osteopaat en een kussen van tachtig euro. Alles een beetje, niets echt.
-- **Zegt letterlijk:** "Ik wil eerst snappen waarom het steeds terugkomt, anders begin ik niet." "Als ik weet hoeveel keer het wordt, kan ik het plannen."
+- **Zegt letterlijk:** "Ik wil eerst snappen waar het steeds vandaan komt, anders begin ik niet." "Met een einddatum erbij wil ik er best over nadenken."
 - **Geld:** Kan het betalen, maar wil eerst weten waarvoor. Vindt een plan met een einddatum meer waard dan losse afspraken.
 - **Haakt af op:** Beloftes als 'binnen zes weken pijnvrij'.
 - **Zoekt hulp via:** Via haar huisarts, en een collega die positief was.
@@ -79,7 +79,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Werkt als administratief medewerker bij de gemeente, getrouwd, twee pubers thuis. Regelt thuis de financiën.
 - **Waarom nu:** Haar rug speelt al maanden op, en een collega die naar de fysio ging is enthousiast.
 - **Al geprobeerd:** Twee behandelingen vorig jaar, die vergoed werden, en daarna niets meer.
-- **Zegt letterlijk:** "Dan wacht ik eerst af of mijn verzekering het vergoedt." "Hoeveel behandelingen heb ik nog over bij mijn verzekering?"
+- **Zegt letterlijk:** "Ik bel eerst even hoeveel keer ik nog vergoed krijg." "Als het niet vergoed wordt, wacht ik liever nog even."
 - **Geld:** Er is ruimte, maar ze haat het idee van iets betalen wat ook gratis had gekund. Ze belt eerst de verzekeraar.
 - **Haakt af op:** Alles waarvan ze niet zeker weet of het vergoed wordt. Dan belt ze eerst de verzekeraar en komt ze vaak niet terug.
 - **Zoekt hulp via:** Via een collega, en daarna vergelijkt ze prijzen online en belt haar verzekeraar.
@@ -92,7 +92,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Vrachtwagenchauffeur, internationaal, vaak vier dagen van huis. Gescheiden, ziet zijn kinderen om het weekend.
 - **Waarom nu:** Zijn onderrug houdt het na zes uur rijden niet meer, en zijn baas heeft gezegd dat hij korter moet rijden als het zo blijft.
 - **Al geprobeerd:** Drie verschillende fysio's, een chiropractor en een stoelkussen van honderd euro.
-- **Zegt letterlijk:** "Mijn vorige fysio liet me alleen maar op een apparaat liggen." "Ik ben er vier dagen niet, hoe moet dat dan?"
+- **Zegt letterlijk:** "Bij mijn vorige fysio lag ik alleen maar op een apparaat." "Ik ben er vier dagen niet, hoe moet dat dan?"
 - **Geld:** Heeft het geld wel, maar heeft er al veel aan uitgegeven zonder resultaat. Betaalt per keer, nooit vooruit.
 - **Haakt af op:** Vooruitbetalen, woorden als 'traject', en een apparaat in plaats van iemand die kijkt.
 - **Zoekt hulp via:** Via een collega-chauffeur, en hij belt liever dan dat hij iets online regelt.
@@ -105,7 +105,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Dakdekker in loondienst, werkt in alle weersomstandigheden. Samenwonend, net een dochtertje gekregen.
 - **Waarom nu:** Hij kwam twee keer met acute pijn, het ging beter, en hij stopte. Nu is het terug na een week tillen in de kou.
 - **Al geprobeerd:** Twee behandelingen bij deze praktijk, daarna 'zelf doorgaan' met de oefeningen, wat neerkwam op niets.
-- **Zegt letterlijk:** "Ik doe de oefeningen echt, maar niet elke dag." "Het ging toch goed?"
+- **Zegt letterlijk:** "Na twee keer ging het toch weer goed?" "Ik doe de oefeningen echt, maar niet elke dag."
 - **Geld:** Betaalt wel voor een behandeling als het pijn doet, maar ziet het nut niet van doorgaan als het beter voelt.
 - **Haakt af op:** Het gevoel dat hij wordt vastgehouden voor omzet.
 - **Zoekt hulp via:** Kent de praktijk al, belt alleen als het pijn doet.
@@ -118,7 +118,7 @@ Gebouwd op 8 eigen cliëntzinnen.
 - **Situatie:** Monteur in de installatietechniek, kreeg twee dagen geleden na het tillen van een ketel pijn die uitstraalt naar zijn been, met een doof gevoel in zijn voet.
 - **Waarom nu:** De pijn is niet minder geworden en het gevoel in zijn voet is anders dan gisteren.
 - **Al geprobeerd:** Pijnstillers en liggen, maar het tintelen en het dove gevoel gaan niet weg.
-- **Zegt letterlijk:** "Ik moet morgen weer op de steiger, dat lukt zo echt niet." "Kan het niet gewoon even recht gezet worden?"
+- **Zegt letterlijk:** "Nog een dag ziek thuis kan niet, ik moet morgen weer de steiger op." "Kan het niet gewoon even recht gezet worden?"
 - **Geld:** Betaalt wat nodig is, als hij snel weer aan het werk kan.
 - **Haakt af op:** Een afspraak over twee weken of het gevoel dat niemand hem serieus neemt.
 - **Zoekt hulp via:** Googelt in paniek en belt de eerste praktijk die opneemt.
@@ -162,7 +162,7 @@ zegt ja 3, twijfelt 0, haakt af 5
 
 Pagina: vragen/02-het-traject-gaat-rugsterk-heten-wat-denk.html
 
-**In het kort:** De naam trekt bijna niemand over de streep en jaagt ook bijna niemand weg. Het splijt op wat 'sterk' oproept: trainen voor Lotte, een sportschool voor Ingrid, en voor Marco een etiket dat een opdrachtgever kan lezen. Wat je leert: het werk zit in de regel onder de naam, met wat iemand weer kan en hoe lang het duurt.
+**In het kort:** Twee van de vier zeggen ja, één twijfelt en één haakt af. Het splijt op wat 'sterk' oproept: trainen voor Lotte, een sportschool voor Ingrid, en voor Marco een etiket dat een opdrachtgever kan lezen. Wat je leert: het werk zit in de regel onder de naam, met wat iemand weer kan en hoe lang het duurt.
 
 **Zwaarste bezwaren:**
 1. 'Sterk' kan lezen als 'jouw rug is zwak', en dat etiket wil niemand waar een baas of opdrachtgever het ziet (Marco).
@@ -177,16 +177,16 @@ Pagina: vragen/02-het-traject-gaat-rugsterk-heten-wat-denk.html
 > **Marco:** Alleen zet ik het niet op het whiteboard in mijn bus. Een opdrachtgever leest 'Rugsterk' en denkt: die tilt mijn kozijnen straks niet meer.
 > **Ingrid:** Dus de naam is het probleem niet, de regel eronder is het werk. Zet erbij wat ik weer kan en hoe lang het duurt.
 
-- Marco: zegt ja. Klinkt als iets doen, al zet hij het niet waar een opdrachtgever het leest.
-- Lotte: zegt ja. Sterk klinkt als trainen, en dat zoekt ze.
-- Ingrid: twijfelt. Ze denkt aan een sportschool en klikt pas als eronder staat wat ze weer kan.
-- Peter: haakt af. Een mooie naam bewijst niets; dat had zijn vorige fysio ook.
+- Marco: zegt ja. Klinkt als iets doen, al zet ik het niet waar een opdrachtgever het leest.
+- Lotte: zegt ja. Sterk klinkt als trainen, en dat zoek ik.
+- Ingrid: twijfelt. Ik denk aan een sportschool en klik pas als eronder staat wat ik weer kan.
+- Peter: haakt af. Een mooie naam bewijst niets; die had mijn vorige fysio ook.
 
 zegt ja 2, twijfelt 1, haakt af 1
 
 - **Weddenschap:** Minstens 3 van 5 cliënten in de wachtkamer raden bij alleen het woord 'Rugsterk' dat het om oefenen en uitleg gaat.
 - **Vraag aan drie echte cliënten:** Vertel eens hoe je de vorige keer een fysio koos: wat las je, en waarop klikte je?
-- **Kleinste test:** Leg in de wachtkamer twee kaartjes neer, met en zonder de regel 'weer tillen, fietsen of hardlopen zonder pijn', en vraag tien mensen welke ze zouden meenemen.
+- **Kleinste test:** Laat vijf mensen in de wachtkamer een kaartje zien met alleen het woord 'Rugsterk', vraag wat ze denken dat het is en schrijf hun antwoord letterlijk op.
 - **Stopregel:** Raden op 13 december minder dan 3 van de 5 waar het om gaat, dan test je een tweede naam naast Rugsterk.
 
 ## Paneldata
@@ -200,8 +200,8 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
  "gemaakt": "2026-11-22",
  "op_aannames": false,
  "praktijk": {
-  "naam": "Fysiotherapie Kern",
-  "wat": "Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65",
+  "naam": "Fysiopraktijk De Verzonnen Rug",
+  "wat": "Verzonnen praktijk, als voorbeeld. Fysiotherapie in Zwolle voor rug- en nekklachten, vooral kantoorwerkers en mensen met zwaar werk (bouw, zorg) van 30 tot 65",
   "aanbod": [
    {
     "naam": "Gratis kennismaking, 15 minuten telefonisch",
@@ -218,7 +218,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
   ]
  },
  "bronnen": {
-  "eigen": 8,
+  "eigen": 5,
   "markt": 0,
   "herkend": 0
  },
@@ -243,7 +243,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Googelt 'fysio Zwolle' in de bus van de klus en belt de eerste die vandaag nog kan.",
    "nachtelijk_googelen": "rug op slot kan ik morgen gewoon steigeren",
    "zegt": [
-    "Ik kan me niet veroorloven om ziek thuis te zitten.",
+    "Een week ziek op de bank, dat kan ik me echt niet veroorloven.",
     "Zeg maar gewoon wat ik moet doen, dan doe ik het."
    ],
    "haakt_af": "Lange wachttijd voor een eerste afspraak en uitleg zonder plan.",
@@ -267,7 +267,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Via de huisarts waar ze zelf werkt, en een buurvrouw die bij jou loopt.",
    "nachtelijk_googelen": "hoeveel fysio vergoed aanvullend pakket hoe zie ik dat in de app",
    "zegt": [
-    "Hoeveel behandelingen heb ik nog over bij mijn verzekering?",
+    "Hoeveel behandelingen heb ik dit jaar nog over, kun jij dat zien?",
     "Ik dacht dat het vanzelf over zou gaan."
    ],
    "haakt_af": "Een prijs zonder uitleg over wat de verzekering vergoedt, en alles wat ze zelf moet bijleggen.",
@@ -291,8 +291,8 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Googelt, vergelijkt reviews en kijkt op Instagram of de praktijk ook sporters helpt.",
    "nachtelijk_googelen": "halve marathon trainen met rugpijn of eerst fysio schema",
    "zegt": [
-    "Als ik weet hoeveel keer het wordt, kan ik het plannen.",
-    "Ik heb in april een halve marathon, red ik dat of niet?"
+    "Ik wil weten waarom het na elke duurloop terugkomt, anders train ik maar wat.",
+    "Als ik weet hoeveel keer het wordt, kan ik het plannen."
    ],
    "haakt_af": "Vaagheid over hoeveel afspraken het worden.",
    "dimensies": {
@@ -315,8 +315,8 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Via haar huisarts, en een collega die positief was.",
    "nachtelijk_googelen": "nekartrose of slijtage verschil uitleg voor leken",
    "zegt": [
-    "Ik wil eerst snappen waarom het steeds terugkomt, anders begin ik niet.",
-    "Als ik weet hoeveel keer het wordt, kan ik het plannen."
+    "Ik wil eerst snappen waar het steeds vandaan komt, anders begin ik niet.",
+    "Met een einddatum erbij wil ik er best over nadenken."
    ],
    "haakt_af": "Beloftes als 'binnen zes weken pijnvrij'.",
    "dimensies": {
@@ -340,8 +340,8 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Via een collega, en daarna vergelijkt ze prijzen online en belt haar verzekeraar.",
    "nachtelijk_googelen": "hoeveel fysio heb ik nog over dit jaar en kan ik dat ergens zien",
    "zegt": [
-    "Dan wacht ik eerst af of mijn verzekering het vergoedt.",
-    "Hoeveel behandelingen heb ik nog over bij mijn verzekering?"
+    "Ik bel eerst even hoeveel keer ik nog vergoed krijg.",
+    "Als het niet vergoed wordt, wacht ik liever nog even."
    ],
    "haakt_af": "Alles waarvan ze niet zeker weet of het vergoed wordt. Dan belt ze eerst de verzekeraar en komt ze vaak niet terug.",
    "dimensies": {
@@ -365,7 +365,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Via een collega-chauffeur, en hij belt liever dan dat hij iets online regelt.",
    "nachtelijk_googelen": "oefeningen rug in vrachtwagen cabine parkeerplaats",
    "zegt": [
-    "Mijn vorige fysio liet me alleen maar op een apparaat liggen.",
+    "Bij mijn vorige fysio lag ik alleen maar op een apparaat.",
     "Ik ben er vier dagen niet, hoe moet dat dan?"
    ],
    "haakt_af": "Vooruitbetalen, woorden als 'traject', en een apparaat in plaats van iemand die kijkt.",
@@ -389,8 +389,8 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Kent de praktijk al, belt alleen als het pijn doet.",
    "nachtelijk_googelen": "rugpijn komt steeds terug na fysio waarom",
    "zegt": [
-    "Ik doe de oefeningen echt, maar niet elke dag.",
-    "Het ging toch goed?"
+    "Na twee keer ging het toch weer goed?",
+    "Ik doe de oefeningen echt, maar niet elke dag."
    ],
    "haakt_af": "Het gevoel dat hij wordt vastgehouden voor omzet.",
    "dimensies": {
@@ -413,7 +413,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "vindt_je": "Googelt in paniek en belt de eerste praktijk die opneemt.",
    "nachtelijk_googelen": "uitstralende pijn been fysio of huisarts eerst",
    "zegt": [
-    "Ik moet morgen weer op de steiger, dat lukt zo echt niet.",
+    "Nog een dag ziek thuis kan niet, ik moet morgen weer de steiger op.",
     "Kan het niet gewoon even recht gezet worden?"
    ],
    "haakt_af": "Een afspraak over twee weken of het gevoel dat niemand hem serieus neemt.",
@@ -535,7 +535,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
     }
    ],
    "kort": [
-    "De naam trekt bijna niemand over de streep en jaagt ook bijna niemand weg.",
+    "Twee van de vier zeggen ja, één twijfelt en één haakt af.",
     "Het splijt op wat 'sterk' oproept: trainen voor Lotte, een sportschool voor Ingrid, en voor Marco een etiket dat een opdrachtgever kan lezen.",
     "Wat je leert: het werk zit in de regel onder de naam, met wat iemand weer kan en hoe lang het duurt."
    ],
@@ -543,7 +543,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
     {
      "nr": 1,
      "oordeel": "ja",
-     "waarom": "Klinkt als iets doen, al zet hij het niet waar een opdrachtgever het leest."
+     "waarom": "Klinkt als iets doen, al zet ik het niet waar een opdrachtgever het leest."
     },
     {
      "nr": 2,
@@ -552,12 +552,12 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
     {
      "nr": 3,
      "oordeel": "ja",
-     "waarom": "Sterk klinkt als trainen, en dat zoekt ze."
+     "waarom": "Sterk klinkt als trainen, en dat zoek ik."
     },
     {
      "nr": 4,
      "oordeel": "twijfel",
-     "waarom": "Ze denkt aan een sportschool en klikt pas als eronder staat wat ze weer kan."
+     "waarom": "Ik denk aan een sportschool en klik pas als eronder staat wat ik weer kan."
     },
     {
      "nr": 5,
@@ -566,7 +566,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
     {
      "nr": 6,
      "oordeel": "nee",
-     "waarom": "Een mooie naam bewijst niets; dat had zijn vorige fysio ook."
+     "waarom": "Een mooie naam bewijst niets; die had mijn vorige fysio ook."
     },
     {
      "nr": 7,
@@ -585,7 +585,7 @@ Niet aanpassen: hiermee bouwt de Cliëntbril de wachtkamer precies zo opnieuw op
    "toetsblok": {
     "weddenschap": "Minstens 3 van 5 cliënten in de wachtkamer raden bij alleen het woord 'Rugsterk' dat het om oefenen en uitleg gaat.",
     "vraag": "Vertel eens hoe je de vorige keer een fysio koos: wat las je, en waarop klikte je?",
-    "minitest": "Leg in de wachtkamer twee kaartjes neer, met en zonder de regel 'weer tillen, fietsen of hardlopen zonder pijn', en vraag tien mensen welke ze zouden meenemen.",
+    "minitest": "Laat vijf mensen in de wachtkamer een kaartje zien met alleen het woord 'Rugsterk', vraag wat ze denken dat het is en schrijf hun antwoord letterlijk op.",
     "stopregel": "Raden op 13 december minder dan 3 van de 5 waar het om gaat, dan test je een tweede naam naast Rugsterk."
    }
   }

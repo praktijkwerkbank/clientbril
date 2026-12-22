@@ -6,9 +6,11 @@ Het is een snelle eerste ronde, geen onderzoek. Elke vraag eindigt met een klein
 
 ## Installeren
 
-1. Download `clientbril.zip`.
-2. In Claude: Instellingen, Mogelijkheden (of Skills), zip uploaden. Code uitvoeren moet aan staan, zodat de skill de wachtkamer kan tekenen.
-3. Typ in een project voor je praktijk: "Bouw mijn cliëntenpanel".
+1. Download `clientbril.zip` bij de [nieuwste release](https://github.com/praktijkwerkbank/clientbril/releases/latest), onder Assets.
+2. Ga in Claude naar Instellingen, Mogelijkheden (Settings, Capabilities) en zet code uitvoeren aan ("Code execution and file creation" of "Create and edit files"), zodat de skill de wachtkamer kan tekenen.
+3. Open in de zijbalk Plugins, klik op Add en dan op Upload plugin, en kies de zip. Staat er in jouw zijbalk nog Customize? Dan upload je hem bij Customize, Skills.
+4. Typ in een project voor je praktijk: "Bouw mijn cliëntenpanel".
+5. Zet het tekstbestand dat je krijgt (`mijn-clientenpanel.md`) in de projectkennis. Vervang het na elke nieuwe vraag door de nieuwe versie.
 
 ## Wat je krijgt
 

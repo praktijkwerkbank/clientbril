@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.0.2 (22 december 2026)
+
+- Het voorbeeld heet nu Fysiopraktijk De Verzonnen Rug en zegt zelf dat de praktijk verzonnen is. De oude naam leek toevallig op die van een bestaande praktijk.
+- In het voorbeeld heeft elke cliënt een eigen zin, en het aantal cliëntzinnen klopt met de intake.
+- De uitleg voor wie zonder code werkt is hersteld: een voorgelegde tekst met `</script>` erin maakt de wachtkamer niet meer stuk.
+- Claude zegt na elke keer bouwen dat je het tekstbestand in je projectkennis zet en de vorige versie weghaalt.
+- Een typefout in `panel.json` geeft een duidelijke melding in plaats van een vastloper of een lege pagina. Getallen in tekstvelden worden gewoon gelezen, en er wordt niets geschreven zolang er een fout in zit.
+- `--check` werkt op elke plek in de opdracht en schrijft nooit iets. Een onbekende optie wordt geweigerd.
+- Het script meldt oude vraagpagina's die niet meer bij het panel horen. Het wist ze niet.
+- Het script waarschuwt nu echt als een stopregel geen datum heeft, en bij een gesprek van meer dan zes beurten.
+- De installatie-uitleg volgt het huidige menu van Claude en linkt naar de zip.
+- Kleine teksten: "every penny counts" in het Engels, `SECURITY.md` ook in het Spaans, de eigen schaallabels staan in het schema, en een verwijzing naar een bestand dat je niet hebt is weg.
+- De waarschuwing dat een kaart je aanbod noemt, werkt nu ook bij namen met een toelichting erachter, zoals "Rugsterk-traject: 8 weken, 6 behandelingen", en kijkt ook naar wat de cliënt letterlijk zegt.
+- Het script waarschuwt als een cliënt geen antwoord heeft bij een vraag, en stopt als een cliënt twee antwoorden heeft. De telling op de pagina klopt daardoor met het aantal cliënten.
+- Het script waarschuwt als er geen eigen zinnen en geen marktzinnen zijn en het panel toch niet als aanname is gemarkeerd.
+- In het voorbeeld over de naam Rugsterk meet de kleinste test nu hetzelfde als de weddenschap en de stopregel.
+- In het Spaans staat er geen euro meer in de geldschaal, zodat die ook buiten Spanje klopt.
+- Het script meldt het als bij een vraag de werkvorm ontbreekt, verkeerd gespeld is of nog uit versie 1 komt, en als `versie` niet op 2 staat bij een nieuw panel. Eerst sloeg het dan bijna alle controles over zonder iets te zeggen. Oude vragen uit een panel van versie 1 blijven gewoon werken.
+- In het voorbeeld over de naam Rugsterk klopt de conclusie nu met de telling, en praten de cliënten in de ik-vorm.
+- Het tabblad heet nu naar de wachtkamer of naar de vraag, in de taal van je panel. Eerst stond er altijd "Cliëntenpanel".
+- Een nummer hoort nu bij één persoon. Vervang je een cliënt die al vragen heeft beantwoord, dan gaat de oude kaart naar `archief` en krijgt de nieuwe een nieuw nummer. Het script waarschuwt als een nummer dubbel staat. Eerst konden oude antwoorden op naam van de nieuwe cliënt komen.
+- Bij één cliënt of één zin staat er nu enkelvoud, zoals "1 verzonnen cliënt", in alle drie de talen.
+
 ## 2.0.1 (13 december 2026)
 
 - Nieuw: `BOUWPAKKET.md` (nl, en, es) over wat de skill is, dat hij komt zoals hij is en wie waarvoor verantwoordelijk is, en `SECURITY.md`.
@@ -8,7 +31,7 @@
 
 ## 2.0.0 (22 november 2026): licht
 
-Na een praktijktest en onderzoek naar verzonnen respondenten (te positief, te veel op elkaar lijkend, geen echte getallen) is de skill lichter en eerlijker gemaakt. Onderbouwing in `ONDERZOEK-lichter-nov2026.md` naast de skillmap.
+Na een praktijktest en onderzoek naar verzonnen respondenten (te positief, te veel op elkaar lijkend, geen echte getallen) is de skill lichter en eerlijker gemaakt.
 
 - Acht cliënten in plaats van twintig, met twee nee-stoelen (`nee_stoel`) die de sterkste reden om af te haken verdedigen. Elke kaart rust op een echte cliëntzin.
 - De kaart gaat over de persoon, nooit over het aanbod: situatie, waarom nu, geprobeerd, eigen woorden, geld, waar ze afhaken, waar ze hulp zoeken. Reacties op een idee staan alleen bij de vraag. Het script waarschuwt als een kaart je aanbod noemt.

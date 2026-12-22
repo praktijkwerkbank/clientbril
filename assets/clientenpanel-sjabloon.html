@@ -251,9 +251,9 @@ const START = /*START*/null;
 "use strict";
 var T = {
   nl:{kicker:"Je cliëntenpanel",title:"De wachtkamer van",
-      quip:function(n){return n+" mensen in de wachtkamer. Niemand leest het tijdschrift van 2019.";},
+      quip:function(n){return n+(n===1?" mens":" mensen")+" in de wachtkamer. Niemand leest het tijdschrift van 2019.";},
       assumptions:"Dit panel rust nog op aannames: er waren geen echte cliëntzinnen. Voeg ze toe, dan wordt het scherper.",
-      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+" eigen cliëntzinnen");if(b.markt)x.push(b.markt+" zinnen uit openbare reviews en fora");if(b.herkend)x.push(b.herkend+" herkende suggesties");return x.length?"Gebouwd op "+x.join(", ")+".":"";},
+      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+(b.eigen===1?" eigen cliëntzin":" eigen cliëntzinnen"));if(b.markt)x.push(b.markt+(b.markt===1?" zin":" zinnen")+" uit openbare reviews en fora");if(b.herkend)x.push(b.herkend+(b.herkend===1?" herkende suggestie":" herkende suggesties"));return x.length?"Gebouwd op "+x.join(", ")+".":"";},
       groups:{kern:"Kern",twijfel:"Twijfelaar",rand:"Randgeval",verwijzer:"Verwijzer of beslisser"},chair:"Nee-stoel",
       years:"jaar",nr:"Nr.",close:"Sluiten",
       f:{situatie:"Situatie",waarom_nu:"Waarom nu",geprobeerd:"Al geprobeerd",geld:"Geld",haakt_af:"Haakt af op",vindt_je:"Zoekt hulp via",wakker:"Ligt wakker van",bezwaar:"Grootste bezwaar",over_de_streep:"Trekt over de streep",schrikt_af:"Schrikt af",zegt:"Zegt letterlijk"},
@@ -263,7 +263,7 @@ var T = {
       v:{ja:"Zegt ja",twijfel:"Twijfelt",nee:"Haakt af",nvt:"N.v.t."},
       pw:{te_goedkoop:"verdacht goedkoop",goed:"prijs voelt goed",duur:"duur, maar te overwegen",te_duur:"te duur"},
       qs:"Wat je je panel vroeg",qsSub:"Elke vraag heeft een eigen pagina. Klik om hem te openen.",noQ:"Nog geen vragen. Leg je panel een prijs, een idee, een naam of een tekst voor.",
-      back:"Terug naar de wachtkamer",note:function(n){return n+" verzonnen cliënten. Dit zijn hypotheses, geen onderzoek. Gemaakt met de Cliëntbril van Praktijkwerkbank (praktijkwerkbank.nl).";},
+      back:"Terug naar de wachtkamer",note:function(n){return n+(n===1?" verzonnen cliënt":" verzonnen cliënten")+". Dit zijn hypotheses, geen onderzoek. Gemaakt met de Cliëntbril van Praktijkwerkbank (praktijkwerkbank.nl).";},
       kort:"In het kort",pos:"Let op: dit panel is opvallend positief. Verzonnen cliënten zeggen sneller ja dan echte. Lees vooral wat de twijfelaars en de nee-stoelen zeggen.",
       objections:"De zwaarste bezwaren",voices:"Wie zegt wat",talk:"Zo ging het gesprek",mod:"Gespreksleider",
       toets:"Toets het deze week bij echte mensen",tb:{weddenschap:"De weddenschap",vraag:"Vraag aan drie echte cliënten",minitest:"De kleinste test",stopregel:"Stopregel"},test:"Toets dit bij een echt mens",
@@ -273,19 +273,19 @@ var T = {
       board:{pin:"Op het prikbord",title:"Je praktijk beter gevonden, met Claude als sparringpartner.",text:"Zes weken, een kleine groep, elke week één stap. Deze wachtkamer is er een van.",link:"praktijkwerkbank.nl",note:"Hangt hier al sinds de vorige wachtkamer. Niemand weet wie hem heeft opgehangen."},
       foot:"Verzonnen profielen. Dit zijn hypotheses, geen onderzoek: toets ze bij echte cliënten. Gemaakt met de Cliëntbril van Praktijkwerkbank (praktijkwerkbank.nl)."},
   en:{kicker:"Your client panel",title:"The waiting room of",
-      quip:function(n){return n+" people in the waiting room. Nobody has touched the magazine from 2019.";},
+      quip:function(n){return n+(n===1?" person":" people")+" in the waiting room. Nobody has touched the magazine from 2019.";},
       assumptions:"This panel still rests on assumptions: there were no real client quotes. Add some and it gets sharper.",
-      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+" quotes from your own clients");if(b.markt)x.push(b.markt+" phrases from public reviews and forums");if(b.herkend)x.push(b.herkend+" suggestions you recognised");return x.length?"Built on "+x.join(", ")+".":"";},
+      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+(b.eigen===1?" quote":" quotes")+" from your own clients");if(b.markt)x.push(b.markt+(b.markt===1?" phrase":" phrases")+" from public reviews and forums");if(b.herkend)x.push(b.herkend+(b.herkend===1?" suggestion":" suggestions")+" you recognised");return x.length?"Built on "+x.join(", ")+".":"";},
       groups:{kern:"Core",twijfel:"Doubter",rand:"Edge case",verwijzer:"Referrer or decider"},chair:"No-chair",
       years:"",nr:"No.",close:"Close",
       f:{situatie:"Situation",waarom_nu:"Why now",geprobeerd:"Already tried",geld:"Money",haakt_af:"Drops out on",vindt_je:"Looks for help through",wakker:"Lies awake about",bezwaar:"Biggest objection",over_de_streep:"What wins them over",schrikt_af:"What scares them off",zegt:"In their own words"},
       fun:{nacht:"Googles at 2 a.m.",achteraf:"Tells a friend afterwards"},
       dimsT:"Where this client stands",axes:"Position on the axes",
-      dims:{geld:["Every euro counts","If it helps, price does not matter"],fase:["Just happened, it has to stop now","Been going on for years"],hulp:["Never looked for help","Has tried a lot"],scepsis:["Believes promises quickly","Sceptical, wants proof"]},
+      dims:{geld:["Every penny counts","If it helps, price does not matter"],fase:["Just happened, it has to stop now","Been going on for years"],hulp:["Never looked for help","Has tried a lot"],scepsis:["Believes promises quickly","Sceptical, wants proof"]},
       v:{ja:"Says yes",twijfel:"Hesitates",nee:"Walks away",nvt:"N/A"},
       pw:{te_goedkoop:"suspiciously cheap",goed:"price feels right",duur:"expensive, but worth considering",te_duur:"too expensive"},
       qs:"What you asked your panel",qsSub:"Every question has its own page. Click to open it.",noQ:"No questions yet. Put a price, an idea, a name or a piece of text before your panel.",
-      back:"Back to the waiting room",note:function(n){return n+" made-up clients. These are hypotheses, not research. Made with the Client Lens by Praktijkwerkbank (praktijkwerkbank.nl).";},
+      back:"Back to the waiting room",note:function(n){return n+(n===1?" made-up client":" made-up clients")+". These are hypotheses, not research. Made with the Client Lens by Praktijkwerkbank (praktijkwerkbank.nl).";},
       kort:"In short",pos:"Note: this panel is remarkably positive. Made-up clients say yes more easily than real ones. Read the doubters and the no-chairs first.",
       objections:"The heaviest objections",voices:"Who says what",talk:"How the conversation went",mod:"Moderator",
       toets:"Test it this week with real people",tb:{weddenschap:"The bet",vraag:"Ask three real clients",minitest:"The smallest test",stopregel:"Stop rule"},test:"Test this with a real person",
@@ -295,19 +295,19 @@ var T = {
       board:{pin:"On the notice board",title:"Get your practice found, with Claude as your sparring partner.",text:"Six weeks, a small group, one step a week. This waiting room is one of them.",link:"praktijkwerkbank.nl",note:"It has been here since the last waiting room. Nobody knows who pinned it up."},
       foot:"Made-up profiles. These are hypotheses, not research: test them with real clients. Made with the Client Lens by Praktijkwerkbank (praktijkwerkbank.nl)."},
   es:{kicker:"Tu panel de clientes",title:"La sala de espera de",
-      quip:function(n){return n+" personas en la sala de espera. Nadie ha abierto la revista de 2019.";},
+      quip:function(n){return n+(n===1?" persona":" personas")+" en la sala de espera. Nadie ha abierto la revista de 2019.";},
       assumptions:"Este panel todavía se basa en suposiciones: no había frases reales de clientes. Añádelas y será más preciso.",
-      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+" frases de tus propios clientes");if(b.markt)x.push(b.markt+" frases de reseñas y foros públicos");if(b.herkend)x.push(b.herkend+" sugerencias que reconociste");return x.length?"Construido con "+x.join(", ")+".":"";},
+      sources:function(b){var x=[];if(b.eigen)x.push(b.eigen+(b.eigen===1?" frase":" frases")+" de tus propios clientes");if(b.markt)x.push(b.markt+(b.markt===1?" frase":" frases")+" de reseñas y foros públicos");if(b.herkend)x.push(b.herkend+(b.herkend===1?" sugerencia":" sugerencias")+" que reconociste");return x.length?"Construido con "+x.join(", ")+".":"";},
       groups:{kern:"Núcleo",twijfel:"Indeciso",rand:"Caso límite",verwijzer:"Derivador o decisor"},chair:"Silla del no",
       years:"años",nr:"N.º",close:"Cerrar",
       f:{situatie:"Situación",waarom_nu:"Por qué ahora",geprobeerd:"Ya ha probado",geld:"Dinero",haakt_af:"Se va cuando",vindt_je:"Busca ayuda en",wakker:"Le quita el sueño",bezwaar:"Mayor objeción",over_de_streep:"Lo que le convence",schrikt_af:"Lo que le espanta",zegt:"Con sus palabras"},
       fun:{nacht:"Busca en Google a las 2 de la mañana",achteraf:"Le cuenta después a una amiga"},
       dimsT:"Dónde está este cliente",axes:"Posición en los ejes",
-      dims:{geld:["Cada euro cuenta","Si ayuda, el precio da igual"],fase:["Acaba de pasar, tiene que parar ya","Lleva años así"],hulp:["Nunca ha pedido ayuda","Ya ha probado mucho"],scepsis:["Se cree rápido lo que le prometen","Escéptico, quiere pruebas"]},
+      dims:{geld:["Va muy justo de dinero","Si ayuda, el precio da igual"],fase:["Acaba de pasar, tiene que parar ya","Lleva años así"],hulp:["Nunca ha pedido ayuda","Ya ha probado mucho"],scepsis:["Se cree rápido lo que le prometen","Escéptico, quiere pruebas"]},
       v:{ja:"Dice que sí",twijfel:"Duda",nee:"Se va",nvt:"N/A"},
       pw:{te_goedkoop:"sospechosamente barato",goed:"el precio le parece bien",duur:"caro, pero se lo pensaría",te_duur:"demasiado caro"},
       qs:"Lo que preguntaste a tu panel",qsSub:"Cada pregunta tiene su propia página. Haz clic para abrirla.",noQ:"Todavía no hay preguntas. Presenta a tu panel un precio, una idea, un nombre o un texto.",
-      back:"Volver a la sala de espera",note:function(n){return n+" clientes inventados. Son hipótesis, no una investigación. Hecho con la Lente del cliente de Praktijkwerkbank (praktijkwerkbank.nl).";},
+      back:"Volver a la sala de espera",note:function(n){return n+(n===1?" cliente inventado":" clientes inventados")+". Son hipótesis, no una investigación. Hecho con la Lente del cliente de Praktijkwerkbank (praktijkwerkbank.nl).";},
       kort:"En resumen",pos:"Atención: este panel es muy positivo. Los clientes inventados dicen que sí más fácilmente que los reales. Lee primero a los indecisos y a las sillas del no.",
       objections:"Las objeciones de más peso",voices:"Quién dice qué",talk:"Así fue la conversación",mod:"Moderador",
       toets:"Compruébalo esta semana con personas reales",tb:{weddenschap:"La apuesta",vraag:"Pregunta a tres clientes reales",minitest:"La prueba más pequeña",stopregel:"Regla para parar"},test:"Compruébalo con una persona real",
@@ -382,9 +382,16 @@ function go(view, i){
   render(); try { window.scrollTo(0, 0); } catch (e) {}
 }
 
+// the name of the browser tab: the question on its own page, otherwise the waiting room
+function pageTitle(q){
+  var s = String((q && q.vraag) || (L.title + " " + ((D.praktijk && D.praktijk.naam) || ""))).replace(/\s+/g, " ").trim(), c = Array.from(s);
+  return c.length > 90 ? c.slice(0, 89).join("").trim() + "…" : s;
+}
 function render(){
   app.innerHTML = "";
-  if (state.view === "q" && (D.vragen||[])[state.i]) sheet(D.vragen[state.i]); else room();
+  var q = state.view === "q" ? (D.vragen||[])[state.i] : null;
+  document.title = pageTitle(q);
+  if (q) sheet(q); else room();
 }
 
 function room(){
