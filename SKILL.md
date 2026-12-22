@@ -4,7 +4,7 @@ description: "Builds a small panel of 8 made-up but realistic clients of your pr
 license: CC BY 4.0 for the texts, MIT for the script and template (see LICENSE)
 metadata:
   author: Jens Kemna, Praktijkwerkbank (praktijkwerkbank.nl)
-  version: "2.0.2 (december 2026)"
+  version: "2.0.3 (december 2026)"
 ---
 
 # The Client Lens (Cliëntbril / Lente del cliente)

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.3 (22 december 2026)
+
+- BOUWPAKKET zegt nu dat de skill in je eigen Claude-account draait en dat wat je typt naar Anthropic gaat, de maker van Claude, en niet naar Praktijkwerkbank of Jens Kemna; je hoeft hiervoor niets te doen.
+
 ## 2.0.2 (22 december 2026)
 
 - Het voorbeeld heet nu Fysiopraktijk De Verzonnen Rug en zegt zelf dat de praktijk verzonnen is. De oude naam leek toevallig op die van een bestaande praktijk.
